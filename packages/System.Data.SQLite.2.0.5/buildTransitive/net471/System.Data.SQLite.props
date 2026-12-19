@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <UseSystemDataSQLiteNativePreloader Condition="'$(UseSystemDataSQLiteNativePreloader)' == ''">true</UseSystemDataSQLiteNativePreloader>
+  </PropertyGroup>
+</Project>

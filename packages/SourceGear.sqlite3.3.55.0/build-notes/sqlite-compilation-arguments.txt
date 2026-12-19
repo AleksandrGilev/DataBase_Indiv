@@ -1,0 +1,41 @@
+SQLite compilation arguments for sqlite3 source folder 3.55.0
+
+Only SQLITE_* preprocessor definitions are listed. Optimization, ABI,
+toolchain, linker, signing, and SourceGear activation arguments are omitted.
+
+These SQLite compilation arguments are common to all builds:
+  -DSQLITE_CORE
+  -DSQLITE_DEFAULT_FOREIGN_KEYS=1
+  -DSQLITE_DQS=0
+  -DSQLITE_ENABLE_COLUMN_METADATA
+  -DSQLITE_ENABLE_FTS3_PARENTHESIS
+  -DSQLITE_ENABLE_FTS4
+  -DSQLITE_ENABLE_FTS5
+  -DSQLITE_ENABLE_GEOPOLY
+  -DSQLITE_ENABLE_JSON1
+  -DSQLITE_ENABLE_MATH_FUNCTIONS
+  -DSQLITE_ENABLE_PREUPDATE_HOOK
+  -DSQLITE_ENABLE_RTREE
+  -DSQLITE_ENABLE_SESSION
+  -DSQLITE_ENABLE_SNAPSHOT
+  -DSQLITE_LIKE_DOESNT_MATCH_BLOBS
+
+Platform and output-group differences:
+
+  Applies to:
+    android: e_sqlite3, sds_sqlite3
+    ios: e_sqlite3, sds_sqlite3
+    linux: e_sqlite3, sds_sqlite3
+    maccatalyst: e_sqlite3, sds_sqlite3
+    macos: e_sqlite3, sds_sqlite3
+    tvos: e_sqlite3, sds_sqlite3
+    wasm: e_sqlite3, sds_sqlite3
+  Additional arguments:
+    -DSQLITE_OS_UNIX
+
+  Applies to:
+    windows: e_sqlite3, sds_sqlite3
+  Additional arguments:
+    -DSQLITE_API=__declspec(dllexport)
+    -DSQLITE_OS_WIN
+    -DSQLITE_WIN32_FILEMAPPING_API=1
